@@ -6,8 +6,41 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3FEFCB152FCD87C70057E0BA /* TrashVehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB142FCD87C70057E0BA /* TrashVehicle.swift */; };
+		3FEFCB172FCD87C70057E0BA /* TrashcarCSVLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB162FCD87C70057E0BA /* TrashcarCSVLoader.swift */; };
+		3FEFCB192FCD87C80057E0BA /* TrashcarDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB182FCD87C80057E0BA /* TrashcarDashboardViewModel.swift */; };
+		3FEFCB1B2FCD88110057E0BA /* AnimatedNumberText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB1A2FCD88110057E0BA /* AnimatedNumberText.swift */; };
+		3FEFCB1D2FCD88110057E0BA /* VehicleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB1C2FCD88110057E0BA /* VehicleDetailView.swift */; };
+		3FEFCB1F2FCD88110057E0BA /* FilterBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB1E2FCD88110057E0BA /* FilterBarView.swift */; };
+		3FEFCB212FCD88110057E0BA /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB202FCD88110057E0BA /* DashboardView.swift */; };
+		3FEFCB232FCD88110057E0BA /* TrashcarMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB222FCD88110057E0BA /* TrashcarMapView.swift */; };
+		3FEFCB252FCD88110057E0BA /* VehicleListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB242FCD88110057E0BA /* VehicleListView.swift */; };
+		3FEFCB272FCD88110057E0BA /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB262FCD88110057E0BA /* StatisticsView.swift */; };
+		3FEFCB292FCD8A750057E0BA /* default.csv in Resources */ = {isa = PBXBuildFile; fileRef = 3FEFCB282FCD8A750057E0BA /* default.csv */; };
+		3FEFCB2B2FCD95550057E0BA /* NearbyRouteCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB2A2FCD95550057E0BA /* NearbyRouteCandidate.swift */; };
+		3FEFCB2D2FCD95C80057E0BA /* NearbyRouteSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB2C2FCD95C80057E0BA /* NearbyRouteSearchView.swift */; };
+		3FEFCB2F2FCD9A820057E0BA /* TrashcarDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB2E2FCD9A820057E0BA /* TrashcarDataService.swift */; };
+		3FEFCB312FCD9AD40057E0BA /* DataStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFCB302FCD9AD40057E0BA /* DataStatusView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3FEFCB002FCD7CFA0057E0BA /* trashcar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = trashcar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FEFCB142FCD87C70057E0BA /* TrashVehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashVehicle.swift; sourceTree = "<group>"; };
+		3FEFCB162FCD87C70057E0BA /* TrashcarCSVLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashcarCSVLoader.swift; sourceTree = "<group>"; };
+		3FEFCB182FCD87C80057E0BA /* TrashcarDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashcarDashboardViewModel.swift; sourceTree = "<group>"; };
+		3FEFCB1A2FCD88110057E0BA /* AnimatedNumberText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedNumberText.swift; sourceTree = "<group>"; };
+		3FEFCB1C2FCD88110057E0BA /* VehicleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailView.swift; sourceTree = "<group>"; };
+		3FEFCB1E2FCD88110057E0BA /* FilterBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterBarView.swift; sourceTree = "<group>"; };
+		3FEFCB202FCD88110057E0BA /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3FEFCB222FCD88110057E0BA /* TrashcarMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashcarMapView.swift; sourceTree = "<group>"; };
+		3FEFCB242FCD88110057E0BA /* VehicleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleListView.swift; sourceTree = "<group>"; };
+		3FEFCB262FCD88110057E0BA /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		3FEFCB282FCD8A750057E0BA /* default.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = default.csv; sourceTree = "<group>"; };
+		3FEFCB2A2FCD95550057E0BA /* NearbyRouteCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRouteCandidate.swift; sourceTree = "<group>"; };
+		3FEFCB2C2FCD95C80057E0BA /* NearbyRouteSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRouteSearchView.swift; sourceTree = "<group>"; };
+		3FEFCB2E2FCD9A820057E0BA /* TrashcarDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashcarDataService.swift; sourceTree = "<group>"; };
+		3FEFCB302FCD9AD40057E0BA /* DataStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStatusView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +67,21 @@
 			children = (
 				3FEFCB022FCD7CFA0057E0BA /* trashcar */,
 				3FEFCB012FCD7CFA0057E0BA /* Products */,
+				3FEFCB142FCD87C70057E0BA /* TrashVehicle.swift */,
+				3FEFCB162FCD87C70057E0BA /* TrashcarCSVLoader.swift */,
+				3FEFCB182FCD87C80057E0BA /* TrashcarDashboardViewModel.swift */,
+				3FEFCB1A2FCD88110057E0BA /* AnimatedNumberText.swift */,
+				3FEFCB1C2FCD88110057E0BA /* VehicleDetailView.swift */,
+				3FEFCB1E2FCD88110057E0BA /* FilterBarView.swift */,
+				3FEFCB202FCD88110057E0BA /* DashboardView.swift */,
+				3FEFCB222FCD88110057E0BA /* TrashcarMapView.swift */,
+				3FEFCB242FCD88110057E0BA /* VehicleListView.swift */,
+				3FEFCB262FCD88110057E0BA /* StatisticsView.swift */,
+				3FEFCB282FCD8A750057E0BA /* default.csv */,
+				3FEFCB2A2FCD95550057E0BA /* NearbyRouteCandidate.swift */,
+				3FEFCB2C2FCD95C80057E0BA /* NearbyRouteSearchView.swift */,
+				3FEFCB2E2FCD9A820057E0BA /* TrashcarDataService.swift */,
+				3FEFCB302FCD9AD40057E0BA /* DataStatusView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +157,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3FEFCB292FCD8A750057E0BA /* default.csv in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +168,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3FEFCB1B2FCD88110057E0BA /* AnimatedNumberText.swift in Sources */,
+				3FEFCB272FCD88110057E0BA /* StatisticsView.swift in Sources */,
+				3FEFCB2F2FCD9A820057E0BA /* TrashcarDataService.swift in Sources */,
+				3FEFCB152FCD87C70057E0BA /* TrashVehicle.swift in Sources */,
+				3FEFCB252FCD88110057E0BA /* VehicleListView.swift in Sources */,
+				3FEFCB2B2FCD95550057E0BA /* NearbyRouteCandidate.swift in Sources */,
+				3FEFCB172FCD87C70057E0BA /* TrashcarCSVLoader.swift in Sources */,
+				3FEFCB312FCD9AD40057E0BA /* DataStatusView.swift in Sources */,
+				3FEFCB212FCD88110057E0BA /* DashboardView.swift in Sources */,
+				3FEFCB1F2FCD88110057E0BA /* FilterBarView.swift in Sources */,
+				3FEFCB2D2FCD95C80057E0BA /* NearbyRouteSearchView.swift in Sources */,
+				3FEFCB192FCD87C80057E0BA /* TrashcarDashboardViewModel.swift in Sources */,
+				3FEFCB1D2FCD88110057E0BA /* VehicleDetailView.swift in Sources */,
+				3FEFCB232FCD88110057E0BA /* TrashcarMapView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
